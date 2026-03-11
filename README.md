@@ -22,7 +22,7 @@ RunRadar orchestrates multiple agents to:
 ### 1) Install
 
 ~~~bash
-git clone <repository-url>
+git clone https://github.com/giulianotesta7/run-radar
 cd run-radar/app
 uv sync
 ~~~
@@ -129,7 +129,7 @@ main()
 ---
 
 
-## Roadmap (ideas)
+## Roadmap
 
 - Subscriber lists / multiple recipients
 - Scheduling (cron)
